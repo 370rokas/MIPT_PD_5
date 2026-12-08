@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Weather-blue Material 3 scheme; dark values live in values-night/colors.xml. -->
+    <style name="Base.Theme.MIPT_PD_5" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sky_primary</item>
+        <item name="colorOnPrimary">@color/sky_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/sky_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/sky_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/sky_secondary</item>
+        <item name="colorOnSecondary">@color/sky_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/sky_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/sky_onSecondaryContainer</item>
+        <item name="colorSurface">@color/sky_surface</item>
+        <item name="colorOnSurface">@color/sky_onSurface</item>
+        <item name="colorSurfaceVariant">@color/sky_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/sky_onSurfaceVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/sky_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/sky_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/sky_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/sky_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/sky_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/sky_outline</item>
+        <item name="colorOutlineVariant">@color/sky_outlineVariant</item>
+        <item name="android:colorBackground">@color/sky_surface</item>
+    </style>
+
+    <style name="Theme.MIPT_PD_5" parent="Base.Theme.MIPT_PD_5" />
+</resources>
